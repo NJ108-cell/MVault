@@ -4,7 +4,14 @@
 
 **Project dashboard:** [Repository](https://github.com/NJ108-cell/MVault) · [Issues](https://github.com/NJ108-cell/MVault/issues) · [Commits](https://github.com/NJ108-cell/MVault/commits/master) · [Releases](https://github.com/NJ108-cell/MVault/releases)
 
-[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
+<table><tr><td><strong>PERSONAL FINANCE / VAULT VIEW</strong><br>Budgets, reserves, anomaly signals, and forward-looking cash-flow ideas in one financial control surface.</td></tr><tr><td><code>PLAN</code> &nbsp; → &nbsp; <code>PROTECT</code> &nbsp; → &nbsp; <code>UNDERSTAND</code></td></tr></table>
+
+<details><summary>Open the vault index</summary>
+
+[Core capabilities](#core-superpowers) · [Technology](#tech-stack) · [Architecture](#system-architecture)
+
+</details>
+
 
 ## Overview
 
@@ -39,7 +46,7 @@ Use the project-specific commands and workflows documented below.
 
 ## Detailed documentation
 
-## 🏛️ Executive Summary
+##  Executive Summary
 
 **Smart Expense Manager** is not a passive expense tracker — it behaves like a **digital CFO**. It enforces rules, blocks emotional overspending, auto-builds emergency reserves, and routes surplus into smart allocations like stocks and FDs.
 
@@ -49,19 +56,19 @@ Instead of just logging past mistakes, it **orchestrates your future solvency** 
 
 ---
 
-## 💎 Core Superpowers
+##  Core Superpowers
 
 | Feature               | Icon | How It Wins                                                                 |
 |-----------------------|------|-----------------------------------------------------------------------------|
-| **Hard-Lock Budgets** | 🛡️   | Ironclad ceilings — overspend attempts are blocked before money leaves.     |
-| **Emergency Vault**   | 🔒   | Auto-siphons a fixed % of income into an untouchable reserve pool.          |
-| **Anomaly Hunter**    | 🚨   | Flags unusual spikes (e.g., “Dining Out +300%”) with real-time alerts.      |
-| **AI Investment Engine** | 📈 | Generates risk‑aligned allocation ideas (e.g., NIFTY50 vs FD).              |
-| **Cashflow Oracle**   | 🔮   | Predicts 30–90 day liquidity shortfalls using pandas time‑series models.    |
+| **Hard-Lock Budgets** |    | Ironclad ceilings — overspend attempts are blocked before money leaves.     |
+| **Emergency Vault**   |    | Auto-siphons a fixed % of income into an untouchable reserve pool.          |
+| **Anomaly Hunter**    |    | Flags unusual spikes (e.g., “Dining Out +300%”) with real-time alerts.      |
+| **AI Investment Engine** |  | Generates risk‑aligned allocation ideas (e.g., NIFTY50 vs FD).              |
+| **Cashflow Oracle**   |    | Predicts 30–90 day liquidity shortfalls using pandas time‑series models.    |
 
 ---
 
-## 🧱 Tech Stack
+##  Tech Stack
 
 <div align="center">
 
@@ -80,7 +87,7 @@ Instead of just logging past mistakes, it **orchestrates your future solvency** 
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 ```mermaid
 flowchart LR
@@ -103,7 +110,7 @@ flowchart LR
 
 ---
 
-## 📊 Key Metrics
+##  Key Metrics
 
 | Metric                       | Value                     | Notes                                      |
 |-----------------------------|---------------------------|--------------------------------------------|
@@ -116,16 +123,16 @@ flowchart LR
 
 ---
 
-## ⚙️ Installation & Setup
+## ⚙ Installation & Setup
 
-### 1️⃣ Clone the repository
+### 1 Clone the repository
 
 ```bash
 git clone https://github.com/yourusername/smart-expense-manager.git
 cd smart-expense-manager
 ```
 
-### 2️⃣ Create and activate virtual environment
+### 2 Create and activate virtual environment
 
 ```bash
 python -m venv venv
@@ -137,7 +144,7 @@ source venv/bin/activate
 venv\Scripts\activate
 ```
 
-### 3️⃣ Install dependencies
+### 3 Install dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -150,7 +157,7 @@ Common dependencies:
 - yfinance / alpha_vantage (for market data phases)  
 - cryptography / pyAesCrypt (encryption)
 
-### 4️⃣ Run the engine
+### 4 Run the engine
 
 ```bash
 python main.py
@@ -158,25 +165,25 @@ python main.py
 
 ---
 
-## 🧪 Sample Output
+##  Sample Output
 
 ```text
-[🚀 MARCH 2026 FINANCIAL INTEL]
+[ MARCH 2026 FINANCIAL INTEL]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-💰 Net Income:     ₹ 65,000.00
-💸 Spent:          ₹ 21,000.00 (32% of income)
-🔒 Vaulted:        ₹ 13,000.00 (20% auto-locked)
+ Net Income:     ₹ 65,000.00
+ Spent:          ₹ 21,000.00 (32% of income)
+ Vaulted:        ₹ 13,000.00 (20% auto-locked)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-📈 AI ALERT:
+ AI ALERT:
   -  Allocate ₹ 12,000 → NIFTY50 (8.2% projected ROI)
   -  Allocate ₹  9,000 → Fixed Deposit (6.5% APY, 12 mo lock)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-⚠️  Dining Out: 192% vs last month → Hard-Lock triggers in 2 days
+⚠  Dining Out: 192% vs last month → Hard-Lock triggers in 2 days
 ```
 
 ---
 
-## 🧬 Core Modules
+##  Core Modules
 
 | Module              | Responsibility                                      |
 |---------------------|-----------------------------------------------------|
@@ -190,17 +197,17 @@ python main.py
 
 ---
 
-## 🗺️ Roadmap
+##  Roadmap
 
-- ✅ **Phase I**: Transaction ledger + auto‑categorization (basic NLP rules).  
-- ✅ **Phase II**: Hard‑lock budgets + anomaly detection.  
-- 🔄 **Phase III**: Live market integration (Yahoo Finance / Alpha Vantage).  
-- 🚀 **Phase IV**: React dashboard + predictive ML (cashflow forecasting ~95% accuracy).  
-- 🌟 **Phase V**: Wearable alerts + gesture‑based confirmations (IoT / wearable tie‑in).  
+-  **Phase I**: Transaction ledger + auto‑categorization (basic NLP rules).  
+-  **Phase II**: Hard‑lock budgets + anomaly detection.  
+-  **Phase III**: Live market integration (Yahoo Finance / Alpha Vantage).  
+-  **Phase IV**: React dashboard + predictive ML (cashflow forecasting ~95% accuracy).  
+-  **Phase V**: Wearable alerts + gesture‑based confirmations (IoT / wearable tie‑in).  
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 1. **Fork** the repository  
 2. **Create a feature branch**  
@@ -223,14 +230,14 @@ Good contribution ideas:
 
 ---
 
-## ⚖️ Disclaimer
+## ⚖ Disclaimer
 
 > This project provides **math-based suggestions only** and is meant for educational and experimental purposes.  
 > It is **not financial advice**. Always **do your own research (DYOR)** before making investment decisions.
 
 ---
 
-## 📬 Contact
+##  Contact
 
 **Author:** Naman Jain  
 **Focus:** FinTech · AI · Systems Design  
@@ -241,7 +248,7 @@ Good contribution ideas:
 
 <div align="center">
   <br/>
-  <b>💎 Discipline Today. Freedom Tomorrow. Automate the gap between both.</b>
+  <b> Discipline Today. Freedom Tomorrow. Automate the gap between both.</b>
   <br/>
   <i>Built for BTech hustlers aiming at serious FinTech roles.</i>
 </div>
