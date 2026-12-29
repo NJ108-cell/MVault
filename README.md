@@ -13,6 +13,18 @@
 </details>
 
 
+<table>
+<tr><td colspan="5" align="center"><strong>FINANCE VAULT / LIVE REPOSITORY PULSE</strong><br><sub>Project-level counters and activity, not account-wide profile totals.</sub></td></tr>
+<tr><td colspan="5" align="center"><a href="https://github.com/NJ108-cell/MVault/stargazers"><img src="https://img.shields.io/github/stars/NJ108-cell/MVault?style=for-the-badge&amp;color=FBBF24&amp;logo=github&amp;logoColor=white" alt="MVault Stars"></a> <a href="https://github.com/NJ108-cell/MVault/network/members"><img src="https://img.shields.io/github/forks/NJ108-cell/MVault?style=for-the-badge&amp;color=FBBF24&amp;logo=github&amp;logoColor=white" alt="MVault Forks"></a> <a href="https://github.com/NJ108-cell/MVault/issues"><img src="https://img.shields.io/github/issues/NJ108-cell/MVault?style=for-the-badge&amp;color=FBBF24&amp;logo=github&amp;logoColor=white" alt="MVault Issues"></a> <a href="https://github.com/NJ108-cell/MVault/graphs/contributors"><img src="https://img.shields.io/github/contributors/NJ108-cell/MVault?style=for-the-badge&amp;color=FBBF24&amp;logo=github&amp;logoColor=white" alt="MVault Contributors"></a> <a href="https://github.com/NJ108-cell/MVault/pulse"><img src="https://img.shields.io/github/commit-activity/m/NJ108-cell/MVault?style=for-the-badge&amp;color=FBBF24&amp;logo=github&amp;logoColor=white" alt="MVault Monthly commits"></a></td></tr>
+<tr><td colspan="5" align="center"><a href="https://github.com/NJ108-cell/MVault/pulse">Activity timeline</a> · <a href="https://github.com/NJ108-cell/MVault/graphs/languages">Language mix</a> · <a href="https://github.com/NJ108-cell/MVault/graphs/contributors">Contributor graph</a> · <a href="https://github.com/NJ108-cell/MVault/issues">Issue tracker</a></td></tr>
+</table>
+
+<details><summary>Explore the live project dashboard</summary>
+
+[Repository overview](https://github.com/NJ108-cell/MVault) · [Commit history](https://github.com/NJ108-cell/MVault/commits) · [Release history](https://github.com/NJ108-cell/MVault/releases)
+
+</details>
+
 ## Overview
 
 MVault is an expense management interface for tracking spending and budgets.  
