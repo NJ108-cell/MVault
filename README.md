@@ -1,22 +1,43 @@
-<div align="center">
+# MVault Expense Manager
 
-# 🏦 Smart Expense Manager  
+[![Stars](https://img.shields.io/github/stars/NJ108-cell/MVault?style=flat-square)](https://github.com/NJ108-cell/MVault/stargazers) [![Last commit](https://img.shields.io/github/last-commit/NJ108-cell/MVault?style=flat-square&branch=master)](https://github.com/NJ108-cell/MVault/commits/master) [![Primary language](https://img.shields.io/github/languages/top/NJ108-cell/MVault?style=flat-square)](https://github.com/NJ108-cell/MVault)
 
-### Proactive Financial Engineering · AI-Powered Wealth Automation · Future-Proof Solvency  
+**Project dashboard:** [Repository](https://github.com/NJ108-cell/MVault) · [Issues](https://github.com/NJ108-cell/MVault/issues) · [Commits](https://github.com/NJ108-cell/MVault/commits/master) · [Releases](https://github.com/NJ108-cell/MVault/releases)
 
-Visualize your **wealth trajectory in real-time** — built for the next‑gen financier who treats cashflow like code.
+[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
 
-<br/>
+## Overview
 
-![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Frames-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-Encrypted-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![CLI](https://img.shields.io/badge/Interface-CLI%20%2B%20React-0f172a?style=for-the-badge)
-![Security](https://img.shields.io/badge/Security-AES--256-green?style=for-the-badge)
+MVault is an expense management interface for tracking spending and budgets.  
+It presents categorized expenses, spending trends, and budget alerts to support financial planning.  
+The README includes installation, usage, and project architecture details.  
 
-</div>
+## Features
 
----
+- Record and categorize everyday expenses.
+- Monitor budget limits and spending patterns.
+- Surface alerts and cost-saving guidance.
+
+## Technology stack
+
+- **Languages / implementation:** JavaScript.
+- **Frameworks and services:** Refer to the detailed project documentation; no additional dependencies are asserted here.
+
+## Getting started
+
+Follow the installation and run instructions in the detailed documentation below.
+
+## Usage
+
+Use the project-specific commands and workflows documented below.
+
+## Contributing
+
+1. Open an issue describing the proposed change or problem.
+2. Submit focused changes with a clear description and verification notes.
+3. Keep configuration and credentials out of commits.
+
+## Detailed documentation
 
 ## 🏛️ Executive Summary
 
